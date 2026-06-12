@@ -10,7 +10,7 @@
 
   <p align="center">
     <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-4B0082?style=for-the-badge&logo=react&logoColor=white" /></a>
-    <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="https://linkedin.com/in/scream687"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
     <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D44638?style=for-the-badge&logo=gmail&logoColor=white" /></a>
     <a href="https://github.com/yourusername"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   </p>
@@ -193,7 +193,7 @@ Open_To:
 ### 🔗 Connect With Me
 <p align="center">
   <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Gmail-D44638?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/scream687"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/yourusername"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-4B0082?style=for-the-badge&logo=react&logoColor=white" /></a>
 </p>
@@ -205,3 +205,4 @@ Open_To:
   <br><br>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=702963&height=100&section=footer&theme=dark" />
 </div>
+>
